@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuarios</title>
+
+    <link rel="stylesheet" href="/css/main.css">
+
+</head>
+<body>
+    <header>
+        <h1>Gestion de Usuarios</h1>
+
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="/admin/users">Usuarios</a>
+        </nav>
+    </header>
+    
+        <h2>Registrar Usuario</h2>
+         
+
+        <form action="/admin/users" method="POST">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+</body>
+</html>
