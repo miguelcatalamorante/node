@@ -1,0 +1,29 @@
+
+extends layouts/main-layout.pug
+
+block content
+  section.catalog
+    h1 Catálogo de Productos
+    p.catalog-description
+      | Consulta los productos disponibles en TechInventory Manager.
+
+    if prods.length > 0
+      .product-grid
+        each item in prods
+          article.product-card
+            .product-card__header
+              span.category= item.category
+
+            h2= item.title
+
+            p.description= item.description
+
+            .product-card__footer
+              span.price #{item.price.toFixed(2)} €
+              span.product-id ID: #{item.id}
+
+    else
+      .empty-state
+        h2 Inventario vacío
+        p No hay productos registrados en el inventario
+        a.btn(href="/admin/add-product") Añadir primer producto

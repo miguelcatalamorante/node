@@ -1,0 +1,33 @@
+
+doctype html
+html(lang="es")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title #{pageTitle} | TechInventory Manager
+    link(rel="stylesheet", href="/css/main.css")
+    block styles
+
+  body
+    header.main-header
+      nav.main-nav
+        a.logo(href="/") TechInventory Manager
+
+        ul.main-nav__items
+          li.main-nav__item
+            a(
+              href="/",
+              class=path === '/' ? 'active' : ''
+            ) Shop / Catálogo
+
+          li.main-nav__item
+            a(
+              href="/admin/add-product",
+              class=path === '/admin/add-product' ? 'active' : ''
+            ) Add Product / Añadir Producto
+
+    main.container
+      block content
+
+    footer.main-footer
+      p TechInventory Manager - DWES 2º DAW
